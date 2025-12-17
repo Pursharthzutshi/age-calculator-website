@@ -1,0 +1,9 @@
+.device-toggle-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--space-xl);
+}
+
+.toggle-icon {
+    margin-right: var(--space-xs);
+}

@@ -1,0 +1,12 @@
+.privacy-page {
+    padding-top: 72px;
+}
+
+.privacy-page .content-section a {
+    color: var(--color-primary);
+    transition: color var(--transition-fast);
+}
+
+.privacy-page .content-section a:hover {
+    color: var(--color-primary-light);
+}

@@ -1,0 +1,50 @@
+.contact-page {
+    padding-top: 72px;
+    min-height: 80vh;
+}
+
+.contact-card {
+    background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-card-hover) 100%);
+    border-radius: var(--radius-xl);
+    padding: var(--space-3xl);
+    text-align: center;
+    border: 1px solid var(--glass-border);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.contact-icon {
+    font-size: 64px;
+    margin-bottom: var(--space-lg);
+}
+
+.contact-card h3 {
+    font-size: var(--font-size-2xl);
+    margin-bottom: var(--space-md);
+}
+
+.contact-card>p {
+    margin-bottom: var(--space-xl);
+}
+
+.contact-email {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    margin-bottom: var(--space-lg);
+}
+
+.contact-email a {
+    color: var(--color-primary);
+    transition: all var(--transition-fast);
+    display: inline-block;
+}
+
+.contact-email a:hover {
+    color: var(--color-primary-light);
+    transform: scale(1.02);
+}
+
+.contact-note {
+    font-size: var(--font-size-sm);
+    color: var(--text-muted);
+}
